@@ -1,1 +1,9 @@
-Using a "weak" STM32 model
+Its been a while since I have revisted this model, but I thought I would list the main issues that came with this version.
+
+1. Choice of Micro-Controller: It was a very weak stm32, which I thought was acceptable at the time for the project, however I quickly realized that it wasnt sufficent. The idea was that it was a "small", but I once I actually saw the size of the components, I realized how small  they are.
+
+2. I'm fairly certain the boost converter was wired incorrectly for both the schematic and the placement files, although I cannot verify this.
+
+3. Some of the components such as the micro USB B  were not placed on the edge of the PCB, meaning it could nto even be plugged in
+
+4. Outdated components or over reliance on extended components leading to higher price
