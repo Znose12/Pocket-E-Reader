@@ -1,0 +1,63 @@
+//Run this in the arduino IDE to test the functionality of the up, down and select buttons, alongisde the MicroSD card and the esp32
+
+//While everything is plugged in, hold the boot button for about 1 second, then press reset (While still holding boot) and after about another second let go of the boot. Now you can upload ** See firmware folder for what the output should look like 
+
+// SD card test (runs once), then button test (runs forever).
+#include <SPI.h>
+#include <SD.h>
+
+// SD card pins
+const int PIN_SCK  = 19;
+const int PIN_MISO = 18;
+const int PIN_MOSI = 21;
+const int PIN_CS   = 22;
+
+// Button pins (pressed = LOW)
+const int UP = 13, DOWN = 2, SELECT = 15;
+
+void testSD() {
+  SPI.begin(PIN_SCK, PIN_MISO, PIN_MOSI, PIN_CS);
+
+  if (!SD.begin(PIN_CS, SPI, 4000000)) {
+    Serial.println("FAIL: card did not start");
+    return;
+  }
+
+  File file = SD.open("/test.txt", FILE_WRITE);
+  if (!file) {
+    Serial.println("FAIL: could not create file");
+    return;
+  }
+  file.println("Hello from my board");
+  file.close();
+
+  file = SD.open("/test.txt");
+  if (!file) {
+    Serial.println("FAIL: could not reopen file");
+    return;
+  }
+  Serial.print("Read back: ");
+  while (file.available()) Serial.write(file.read());
+  file.close();
+
+  Serial.println("PASS: SD card works");
+}
+
+void setup() {
+  Serial.begin(115200);
+  delay(1000);
+
+  pinMode(UP, INPUT_PULLUP);
+  pinMode(DOWN, INPUT_PULLUP);
+  pinMode(SELECT, INPUT_PULLUP);
+
+  testSD();
+  Serial.println("Now press the buttons");
+}
+
+void loop() {
+  if (digitalRead(UP) == LOW)     Serial.println("UP");
+  if (digitalRead(DOWN) == LOW)   Serial.println("DOWN");
+  if (digitalRead(SELECT) == LOW) Serial.println("SELECT");
+  delay(200);
+}
