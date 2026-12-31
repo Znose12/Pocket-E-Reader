@@ -9,3 +9,5 @@ This leaves the the main focus... the display
 - The ribbon is properly connecting, however I realized that the pins might not actually making contact with the board, I think a simple fix for the design is going to be using a top and bottom FPC connector instead of a pure bottom
 
 I only had to solder the buttons which was relatively easy because it significantly reduced the cost as it wouldnt be considered top and bottom sided 
+
+Note that I also used waveshares model for this design because it was the most cost effective for testing.
