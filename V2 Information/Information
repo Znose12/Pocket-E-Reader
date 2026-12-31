@@ -6,4 +6,4 @@ I used a multi meter to check for both voltage and continuity and everything see
 
 This leaves the the main focus... the display
 - I believe that this isnt a firmware issue, rather an issue with the FPC connector and the FPC ribbon of the display.
-- The ribbon is properly connecting, however I realized that the pins might not actually making contact with the board, I think a simple fix for the design is going to be using a top and bottom FPC connector
+- The ribbon is properly connecting, however I realized that the pins might not actually making contact with the board, I think a simple fix for the design is going to be using a top and bottom FPC connector instead of a pure bottom
