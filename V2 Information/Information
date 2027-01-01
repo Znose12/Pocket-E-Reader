@@ -1,8 +1,9 @@
 I finished this model a while back, but never had the chance to fully test it, I simply plugged everything in and attempted to run some of the e-ink firmware (however it didnt work)
 
-I came back to it and it turns out the majority of the design is actually functional (by this i mean that SD card, the micro controller, the buttons and in theory, the boost converter). 
+I came back to it and it turns out the majority of the design is actually functional*. 
+- The SD card, buttons and microcontroller all worked, and the boost converter passed my continuity checks, however I havent been able to confirm its output with the display running.
+- That, along with a ribbon that fits the connector but I believe isn't making contact.
 
-I used a multi meter to check for both voltage and continuity and everything seems to be in check (including the boost converter)
 
 This leaves the the main focus... the display
 - I believe that this isnt a firmware issue, rather an issue with the FPC connector and the FPC ribbon of the display.
