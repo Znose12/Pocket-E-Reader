@@ -22,3 +22,7 @@ The nice thing about this, is that it doesnt cost any power to hold an image or 
 
 - V3: Changing the E-ink FPC connector for top down connector, battery and wire powered, power buttons... (Maybe front light driver, although I am considering leaving that for modeling the shell).
     - Currently working on V3... Ongoing (hopefully completed by January 5th)
+
+# Photo of most recent Schematic and of PCB
+<img width="739" height="1432" alt="TopDownViewV2" src="https://github.com/user-attachments/assets/3c9407d7-2c22-4e2e-98df-0136ccd1ff36" />
+<img width="1360" height="762" alt="Screenshot 2026-12-31 175915" src="https://github.com/user-attachments/assets/ca72a37a-1010-4d23-851f-b69babd38f96" />
